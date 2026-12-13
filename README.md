@@ -6,7 +6,7 @@ A plain HTML/CSS static website, rebuilt from the Google Sites version, ready fo
 - `index.html` – About (home) page
 - `teaching.html` – Teaching page
 - `css/style.css` – all styling (change colours at the top under `:root`)
-- `images/` – add `logo.png` and `header.jpg` here (see `images/README.txt`)
+- `images/` – your pictures (see `images/README.txt` for the six file names)
 - `.nojekyll` – tells GitHub Pages to serve the files as-is
 
 ## Publish on GitHub Pages
